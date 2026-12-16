@@ -216,6 +216,17 @@ button.ws-kpi:hover{border-color:var(--color-fg-muted)}
 #v-home>.ws-kpis .go{color:#fff;order:3;opacity:.85}
 .ws-block,.ws-card,.ws-phead,.ws-fcard{border-radius:16px;box-shadow:0 2px 10px rgba(20,40,75,.07)}
 .ws-area .ws-small{font-size:.95em;color:var(--color-fg-muted)}
+.ws-dwrap{width:100%;display:flex;flex-direction:column;gap:6px}
+.ws-drow{display:flex;align-items:center;gap:6px;width:100%}
+.ws-dstrip{position:relative;min-width:0;display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;scroll-behavior:smooth;flex:1;padding:4px 2px;scrollbar-width:thin}
+.ws-dstrip .ws-chip{flex:0 0 auto;white-space:nowrap}
+.ws-dnav{flex:0 0 auto;width:34px;height:34px;border-radius:50%;border:1px solid var(--color-border-line);background:var(--color-panel);color:var(--color-fg);font-size:20px;line-height:1;cursor:pointer}
+.ws-dnav:disabled{opacity:.35;cursor:default}
+.ws-drange{width:100%;accent-color:#d35a00;margin:2px 0}
+.ws-dends{display:flex;justify-content:space-between;font-size:12px;color:var(--color-fg-muted)}
+.ws-dcur{font-weight:700;color:#d35a00}
+.ws-law{color:#b54d00;text-decoration:underline dotted;text-underline-offset:2px}.ws-law:hover{text-decoration:underline}
+.ws-law::after{content:"↗";font-size:.8em;margin-left:1px}
 </style>
 <div class="ws ws-page">
   <header id="title" class="ws-hero">
@@ -424,6 +435,35 @@ dash.calc('budsum',{title:'สรุปงบลงทุนตามสถา�
   const m=new Map();for(const r of b){const k=r.fy+'|'+r.status;const x=m.get(k)||{key:k,fy:r.fy,status:r.status,n:0,amount:0,flags:0};x.n++;x.amount+=+r.amount||0;if(r.flag)x.flags++;m.set(k,x);}return [...m.values()];}});
 WSU.view=function(v){WS.view=v;for(const b of document.querySelectorAll('.ws-view')){const on=b.dataset.view===v;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on?'true':'false');}
   for(const x of document.querySelectorAll('.ws-v'))x.hidden=x.dataset.v!==v;};
+
+WSU.LAW={
+ ppa:{u:"https://www.gprocurement.go.th/wps/wcm/connect/f764eeef-c414-45cc-8e84-5cbf8eb398ca/%E0%B8%9E%E0%B8%A3%E0%B8%9A+%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%8B%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%87+%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%A8%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%81%E0%B8%B4%E0%B8%88%E0%B8%88%E0%B8%B2+24+%E0%B8%81%E0%B8%9E+2560.pdf?MOD=AJPERES",p:[1, 1, 1, 1, 3, 4, 4, 5, 6, 6, 6, 6, 6, 7, 7, 7, 7, 7, 8, 8, 9, 9, 9, 9, 10, 11, 11, 11, 11, 12, 12, 12, 13, 13, 13, 13, 14, 14, 14, 15, 15, 15, 15, 16, 16, 16, 16, 17, 17, 17, 18, 18, 18, 19, 19, 19, 20, 21, 21, 21, 21, 21, 22, 22, 22, 23, 23, 24, 24, 24, 25, 25, 25, 26, 26, 26, 27, 27, 27, 27, 27, 28, 28, 28, 28, 28, 28, 28, 29, 29, 29, 29, 29, 30, 30, 30, 31, 31, 31, 31, 32, 32, 32, 33, 33, 33, 34, 34, 34, 35, 35, 35, 35, 35, 35, 36, 36, 36, 36, 37, 37, 37, 38, 38, 38, 39, 39, 40, 40, 41, 41, 41],n:'พ.ร.บ.การจัดซื้อจัดจ้างและการบริหารพัสดุภาครัฐ พ.ศ. 2560 (ราชกิจจานุเบกษา เล่ม 134 ตอนที่ 24 ก) จากเว็บไซต์กรมบัญชีกลาง'},
+ mof:{u:"https://www.gprocurement.go.th/wps/wcm/connect/04245445-9e18-49c6-bb05-dca65ecbaffe/%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%9A%E0%B8%B5%E0%B8%A2%E0%B8%9A%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%A3%E0%B8%A7%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B8%87+%E0%B8%9E%E0%B8%A82560.pdf?MOD=AJPERES",p:[1, 1, 1, 1, 4, 4, 4, 5, 5, 5, 5, 6, 6, 6, 6, 7, 8, 8, 8, 8, 8, 9, 10, 10, 10, 10, 11, 11, 11, 11, 12, 12, 12, 12, 13, 13, 13, 13, 14, 14, 14, 14, 15, 15, 16, 16, 16, 17, 17, 17, 17, 18, 18, 18, 18, 20, 20, 21, 21, 21, 22, 22, 22, 22, 22, 22, 23, 23, 23, 23, 23, 24, 24, 24, 24, 25, 25, 25, 26, 26, 26, 26, 27, 27, 27, 28, 28, 28, 28, 28, 29, 29, 29, 29, 30, 30, 30, 31, 31, 31, 31, 32, 32, 32, 33, 33, 33, 33, 34, 34, 34, 34, 34, 35, 35, 36, 36, 37, 37, 37, 38, 38, 39, 39, 39, 39, 40, 40, 40, 40, 41, 41, 41, 41, 41, 42, 42, 42, 42, 42, 43, 43, 43, 43, 44, 44, 45, 45, 45, 46, 47, 47, 47, 47, 47, 49, 49, 49, 49, 49, 50, 50, 51, 51, 51, 51, 52, 53, 53, 53, 54, 54, 55, 55, 55, 56, 57, 57, 58, 59, 59, 59, 60, 60, 60, 60, 60, 61, 61, 61, 62, 62, 63, 63, 63, 63, 64, 64, 65, 65, 65, 65, 66, 66, 66, 66, 66, 66, 67, 67, 67, 67, 67, 68, 68, 69, 69, 70, 70, 70, 70, 71, 71],n:'ระเบียบกระทรวงการคลังว่าด้วยการจัดซื้อจัดจ้างและการบริหารพัสดุภาครัฐ พ.ศ. 2560 (ราชกิจจานุเบกษา เล่ม 134 ตอนพิเศษ 210 ง) จากเว็บไซต์กรมบัญชีกลาง · ฉบับต้นปี 2560 ควรตรวจฉบับแก้ไขเพิ่มเติมด้วย'},
+ mr:{u:'https://www.gprocurement.go.th/wps/portal/egp/Ministerial_Regulation/04_Not_settled_into_a_Written_Agreement',n:'กฎกระทรวงกำหนดวงเงินการจัดซื้อจัดจ้างพัสดุโดยวิธีเฉพาะเจาะจงฯ พ.ศ. 2560 (ข้อ 1: ไม่เกิน 500,000 บาท) จากเว็บไซต์กรมบัญชีกลาง'},
+ bud:{u:'https://saithong-sakaeo.go.th/fileupload/7172614051.PDF',pg:{29:6,30:6},n:'ระเบียบกระทรวงมหาดไทยว่าด้วยวิธีการงบประมาณขององค์กรปกครองส่วนท้องถิ่น พ.ศ. 2563 (สำเนาราชกิจจานุเบกษา เล่ม 137 ตอนพิเศษ 276 ง) จากเว็บไซต์ อบต.ไทรทอง'},
+ rcv:{u:'https://donsakcity.go.th/storage/uploads/176888971662.pdf',n:'ระเบียบกระทรวงมหาดไทยว่าด้วยการรับเงิน การเบิกจ่ายเงิน การฝากเงิน การเก็บรักษาเงิน และการตรวจเงินของ อปท. พ.ศ. 2566 (ราชกิจจานุเบกษา เล่ม 140 ตอนพิเศษ 271 ง) ฉบับเรียบเรียงโดยเทศบาลเมืองดอนสัก ข้อ 61, 63 อยู่หน้า 20'},
+ oia:{u:'https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER18/DRAWER074/GENERAL/DATA0000/00000009.PDF',n:'พ.ร.บ.ข้อมูลข่าวสารของราชการ พ.ศ. 2540 ฉบับเต็ม จากเว็บไซต์สำนักงานคณะกรรมการข้อมูลข่าวสารของราชการ'}
+};
+WSU.LAWRE=/(พ\.ร\.บ\.\s?(?:การ)?จัดซื้อจัดจ้างฯ?(?:\s*(?:พ\.ศ\.\s*)?2560)?(?:\s*(?:มาตรา|ม\.)\s?\d+)?|พ\.ร\.บ\.\s?ม\.\s?\d+|(?:มาตรา|ม\.)\s?\d+(?![\d+\-.])|ระเบียบ\s?กค\.\s?2560(?:\s*ข้อ\s*\d+(?:\s*[–-]\s*\d+)?)?|ระเบียบข้อ\s?\d+|ระเบียบงบประมาณ(?:ฯ|\s?อปท\.\s?2563)(?:\s*ข้อ\s*\d+(?:\s*[–-]\s*\d+)?)?|ระเบียบ(?:\s?มท\.\s?ว่าด้วยการ)?รับเงินฯ?(?:\s?อปท\.\s?2566)?(?:\s*ข้อ\s*\d+(?:\s*[–-]\s*\d+)?)?|กฎกระทรวง(?:กำหนด)?วงเงินฯ?(?:\s*(?:พ\.ศ\.\s*)?2560)?|พ\.ร\.บ\.ข้อมูลข่าวสารฯ?(?:\s*2540)?)/g;
+WSU.lawUrl=function(s){
+  const num=(re)=>{const m=s.match(re);return m?+m[1]:null;};
+  const L=WSU.LAW;let k,n=null,url,pg=null;
+  if(/ข้อมูลข่าวสาร/.test(s)){k='oia';}
+  else if(/กฎกระทรวง/.test(s)){k='mr';}
+  else if(/รับเงิน/.test(s)){k='rcv';}
+  else if(/งบประมาณ/.test(s)){k='bud';n=num(/ข้อ\s*(\d+)/);if(n&&L.bud.pg[n])pg=L.bud.pg[n];}
+  else if(/ระเบียบ/.test(s)){k='mof';n=num(/ข้อ\s*(\d+)/);if(n&&L.mof.p[n-1])pg=L.mof.p[n-1];}
+  else {k='ppa';n=num(/(?:มาตรา|ม\.)\s?(\d+)/);if(n&&L.ppa.p[n-1])pg=L.ppa.p[n-1];}
+  url=L[k].u+(pg?'#page='+pg:'');return {url,title:L[k].n+(n?' · ข้อ/มาตรา '+n+(pg?' (หน้า PDF '+pg+')':''):'')};
+};
+WSU.lawify=function(el){
+  if(!el)return el;const w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);const nodes=[];let t;while((t=w.nextNode()))if(!t.parentElement.closest('a'))nodes.push(t);
+  for(const node of nodes){const s=node.nodeValue;WSU.LAWRE.lastIndex=0;if(!WSU.LAWRE.test(s))continue;WSU.LAWRE.lastIndex=0;
+    const f=document.createDocumentFragment();let i=0,m;
+    while((m=WSU.LAWRE.exec(s))){if(m.index>i)f.append(s.slice(i,m.index));const r=WSU.lawUrl(m[0]);const a=document.createElement('a');a.href=r.url;a.target='_blank';a.rel='noopener';a.className='ws-law';a.title=r.title;a.textContent=m[0];f.append(a);i=m.index+m[0].length;}
+    if(i<s.length)f.append(s.slice(i));node.replaceWith(f);}
+  return el;
+};
 WSU.redraw=function(names){for(const n of names)dash.draw(n);};
 WSU.mil=function(v){return (Math.round((+v||0)/1e4)/100).toLocaleString('th-TH')+' ล้าน';};
 for(const b of document.querySelectorAll('.ws-view'))b.addEventListener('click',()=>WSU.view(b.dataset.view));
@@ -443,8 +483,21 @@ WSU.wtypeCur=function(){const c=dash.data('typecount');if(c.status!=='ok'||!c.da
 dash.draw('dates',(box)=>{
   const ds=WSU.dates();const d=WSU.cur();
   if(!ds.length){box.replaceChildren(WSU.el('span','ws-empty','—'));return;}
-  box.replaceChildren(...ds.slice(0,14).map(x=>{const b=WSU.el('button','ws-chip'+(x===d?' on':''),WSU.th(x,true));b.type='button';b.setAttribute('aria-pressed',x===d?'true':'false');b.onclick=()=>WSU.go({date:x,pid:null,iid:null});return b;}));
-  if(ds.length>14){const s=WSU.el('select','dash-select');s.setAttribute('aria-label','วันก่อนหน้า');s.append(new Option('วันก่อนหน้า…',''),...ds.slice(14).map(x=>new Option(WSU.th(x),x)));if(ds.indexOf(d)>=14)s.value=d;s.onchange=()=>s.value&&WSU.go({date:s.value,pid:null,iid:null});box.append(s);}
+  const i=Math.max(0,ds.indexOf(d));const go=k=>{k=Math.min(ds.length-1,Math.max(0,k));if(ds[k]!==d)WSU.go({date:ds[k],pid:null,iid:null});};
+  const prev=WSU.el('button','ws-dnav','‹');prev.type='button';prev.setAttribute('aria-label','วันที่ใหม่กว่า');prev.disabled=i===0;prev.onclick=()=>go(i-1);
+  const next=WSU.el('button','ws-dnav','›');next.type='button';next.setAttribute('aria-label','วันที่เก่ากว่า');next.disabled=i===ds.length-1;next.onclick=()=>go(i+1);
+  const strip=WSU.el('div','ws-dstrip');strip.setAttribute('role','group');strip.setAttribute('aria-label','วันที่ตรวจ');
+  let cur=null;
+  strip.append(...ds.map(x=>{const b=WSU.el('button','ws-chip'+(x===d?' on':''),WSU.th(x,true));b.type='button';b.setAttribute('aria-pressed',x===d?'true':'false');b.onclick=()=>WSU.go({date:x,pid:null,iid:null});if(x===d)cur=b;return b;}));
+  const row=WSU.el('div','ws-drow');row.append(prev,strip,next);
+  const rng=document.createElement('input');rng.type='range';rng.className='ws-drange';rng.min=0;rng.max=ds.length-1;rng.step=1;rng.value=i;rng.setAttribute('aria-label','เลื่อนเลือกวันที่ตรวจ');rng.setAttribute('aria-valuetext',WSU.th(d));
+  rng.oninput=()=>{const k=+rng.value;rng.setAttribute('aria-valuetext',WSU.th(ds[k]));lab.textContent=WSU.th(ds[k]);};
+  rng.onchange=()=>go(+rng.value);
+  const lab=WSU.el('span','ws-dcur',WSU.th(d));
+  const ends=WSU.el('div','ws-dends');ends.append(WSU.el('span','',WSU.th(ds[0],true)),lab,WSU.el('span','',WSU.th(ds[ds.length-1],true)));
+  const wrap=WSU.el('div','ws-dwrap');wrap.append(row,rng,ends);
+  box.replaceChildren(wrap);
+  const center=()=>{if(!cur||!strip.isConnected)return;strip.style.scrollBehavior='auto';strip.scrollLeft=cur.offsetLeft-(strip.clientWidth-cur.offsetWidth)/2;strip.style.scrollBehavior='';};requestAnimationFrame(center);setTimeout(center,120);document.fonts&&document.fonts.ready.then(center);
 });
 dash.draw('kpi',(el)=>{
   const c=dash.data('counts');const d=WSU.cur();const r=c.status==='ok'&&c.data?c.data.find(x=>x.date===d):null;
@@ -510,10 +563,11 @@ window.wsLeadItem=function(x,rel){
   const body=WSU.el('div');
   let head;
   if(x.goto){head=WSU.el('button','lk',x.title);head.type='button';head.onclick=()=>{const i=dash.data('issues');const t=i.status==='ok'?i.data.find(y=>y.iid===x.goto):null;WSU.go({pid:t?t.pid:WS.pid,iid:x.goto});};}
+  else if(x.kind==='ระเบียบ'&&(WSU.LAWRE.lastIndex=0,WSU.LAWRE.test(x.title))){const r=WSU.lawUrl(x.title);head=WSU.link(x.title+' ↗',r.url);head.title=r.title;}
   else if(WSU.safe(x.url))head=WSU.link(x.title+' ↗',x.url);
-  else head=WSU.el('span',null,x.title);
+  else head=WSU.lawify(WSU.el('span',null,x.title));
   body.append(WSU.mark(head,'leads','title','lid',x.lid));
-  if(x.detail)body.append(WSU.mark(WSU.el('div','ws-small',x.detail),'leads','detail','lid',x.lid));
+  if(x.detail)body.append(WSU.lawify(WSU.mark(WSU.el('div','ws-small',x.detail),'leads','detail','lid',x.lid)));
   if(rel&&rel.length){const iss=WSU.issues();const r=WSU.el('div','ws-rel');r.append(WSU.el('span','ws-small','ดูข้อ'));
     for(const id of rel){const t=iss.find(y=>y.iid===id);const b=WSU.el('button',null,(t?t.num:id));b.type='button';b.title=t?t.title:'';b.onclick=()=>WSU.go({iid:id});r.append(b);}
     body.append(r);}
@@ -543,7 +597,7 @@ dash.draw('issuelist',(box)=>{
     wrap.append(h);
     if(open){
       const b=WSU.el('div','ws-iss-b');
-      const kv=(k,f,cls)=>{if(!r[f])return;const x=WSU.el('div','ws-kv'+(cls?' '+cls:''));x.append(WSU.el('span','k',k),WSU.mark(WSU.el('span',null,r[f]),'issues',f,'iid',r.iid));b.append(x);};
+      const kv=(k,f,cls)=>{if(!r[f])return;const x=WSU.el('div','ws-kv'+(cls?' '+cls:''));x.append(WSU.el('span','k',k),WSU.lawify(WSU.mark(WSU.el('span',null,r[f]),'issues',f,'iid',r.iid)));b.append(x);};
       kv('หลักฐาน','evidence');kv('ทำไมจึงเป็นปัญหา','why');kv('ยังต้องตรวจ / คำถามที่ควรถาม','question','q');
       const leads=l.status==='ok'?l.data.filter(x=>x.iid===r.iid):[];
       if(leads.length){const lw=WSU.el('div','ws-leads');lw.append(WSU.el('h3',null,'ค้นต่อจากข้อนี้'));
@@ -576,7 +630,7 @@ dash.draw('fdetail',(box)=>{
   const f=dash.data('findings'),a=dash.data('awards');
   if(f.status!=='ok'||!WS.fid){box.replaceChildren(WSU.el('p','ws-empty','เลือกข้อทางซ้าย'));return;}
   const r=f.data.find(x=>x.fid===WS.fid);if(!r){box.replaceChildren(WSU.el('p','ws-empty','—'));return;}
-  const kv=(k,fl,cls)=>{if(!r[fl])return null;const x=WSU.el('div','ws-kv'+(cls?' '+cls:''));x.append(WSU.el('span','k',k),WSU.mark(WSU.el('span',null,r[fl]),'findings',fl,'fid',r.fid));return x;};
+  const kv=(k,fl,cls)=>{if(!r[fl])return null;const x=WSU.el('div','ws-kv'+(cls?' '+cls:''));x.append(WSU.el('span','k',k),WSU.lawify(WSU.mark(WSU.el('span',null,r[fl]),'findings',fl,'fid',r.fid)));return x;};
   const parts=[WSU.mark(WSU.el('h3',null,r.title),'findings','title','fid',r.fid),kv('ข้อเท็จจริง','fact'),kv('ทำไมควรถาม','why'),kv('ข้อที่ทำให้น้ำหนักลดลง','note'),kv('คำถาม / เอกสารที่ควรขอ','question','q')].filter(Boolean);
   if(a.status==='ok'){const rows=a.data.filter(x=>(' '+x.fid+' ').includes(' '+r.fid+' ')).sort((p,q)=>p.posted<q.posted?-1:1);
     if(rows.length){const t=WSU.el('table','ws-tbl');const h=WSU.el('tr');for(const c of ['วันที่ประกาศ','รายการ','ผู้ชนะ','ราคา (บาท)'])h.append(WSU.el('th',null,c));t.append(h);
