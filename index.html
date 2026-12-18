@@ -227,6 +227,12 @@ button.ws-kpi:hover{border-color:var(--color-fg-muted)}
 .ws-dcur{font-weight:700;color:#d35a00}
 .ws-law{color:#b54d00;text-decoration:underline dotted;text-underline-offset:2px}.ws-law:hover{text-decoration:underline}
 .ws-law::after{content:"↗";font-size:.8em;margin-left:1px}
+.ws-special{order:1;display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;text-decoration:none;color:inherit;background:var(--color-panel);border:2px solid #d35a00;border-radius:18px;padding:16px 20px}
+.ws-special:hover{background:rgba(211,90,0,.06)}
+.ws-special .tag{background:#d35a00;color:#fff;border-radius:999px;padding:2px 12px;font-weight:800;font-size:var(--cds-font-size-caption)}
+.ws-special b{display:block;font-size:calc(var(--cds-font-size-title) * 1.05);line-height:1.3}
+.ws-special .t{flex:1 1 300px;min-width:0}
+.ws-special .go{color:#d35a00;font-weight:700;white-space:nowrap}
 </style>
 <div class="ws ws-page">
   <header id="title" class="ws-hero">
@@ -252,6 +258,7 @@ button.ws-kpi:hover{border-color:var(--color-fg-muted)}
       <button type="button" class="ws-kpi bad" data-goto="awards" data-embeddable><span class="ws-small">รูปแบบที่ควรถาม ระดับสูง</span><span class="v ws-num" data-draw="homek" data-k="fhigh" data-source="homesum" data-field="fhigh">—</span><span class="go">ดูรายละเอียด →</span></button>
       <button type="button" class="ws-kpi" data-goto="budget" data-embeddable><span class="ws-small">งบลงทุนปี 2569 ที่ยังไม่พบผู้ชนะ (รายการ)</span><span class="v ws-num" data-draw="homek" data-k="bflag" data-source="homesum" data-field="bflag">—</span><span class="go">ดูงบลงทุน →</span></button>
     </section>
+    <a class="ws-special" href="https://pjitjeerung-jpg.github.io/chiangmai-pao-procurement/selection69/" target="_blank" rel="noopener"><div class="t"><span class="tag">รายงานพิเศษ</span><b>91 งานจ้างวิธีคัดเลือก อ้าง “เร่งด่วน” ช่วงปลายปีงบ 69 รวม 182 ล้านบาท</b><span class="ws-small">ใครยื่น ใครชนะ ราคาห่างกันเท่าไร และใครชนะในพื้นที่ไหน กดดูผู้ยื่นราคาได้ทุกโครงการ</span></div><span class="go">เปิดอ่าน →</span></a>
     <section class="ws-block">
       <h2>ประเด็นที่ควรดูก่อน</h2>
       <div class="ws-top" data-draw="hometop" data-source="projects findings budget"></div>
