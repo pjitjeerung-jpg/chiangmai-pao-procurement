@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>จับตางบ อบจ. แอป</title>
+<meta name="claude:search" content="หน้าเว็บแบบแอปมือถือ ติดตามการจัดซื้อจัดจ้างของ อบจ.เชียงใหม่ ปีงบประมาณ 2570 ข้อมูลครบทั้งร่างสเปก ผลจัดซื้อ งบที่สภาอนุมัติ และงานในพื้นที่ มีแถบเมนูด้านล่าง ฟีดสรุปวันนี้ ทางลัดเป็นไอคอน พื้นขาว สีส้มกับน้ำเงินเข้ม">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbeee9,#1b1424);--ink:light-dark(#14213d,#f4ecf2);--card:light-dark(#fff,#261d31);--mute:light-dark(#4f5873,#c3b6c7);--line:light-dark(#ecd9d2,#3a2e46);--or:#f26b1d;--ol:light-dark(#b9480a,#ff9a5a);--navy:#14213d;--pink:#f6d9d2;--good:light-dark(#2d6a4f,#7fd1a8);--bad:light-dark(#c0262f,#ff8a8f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Sarabun,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:var(--ol)}
+h1,h2,h3{font-family:Kanit,sans-serif;line-height:1.12;margin:0 0 .4em}
+h2{font-size:clamp(26px,4vw,36px);font-weight:800}
+h3{font-size:21px;font-weight:600}
+p{margin:0 0 .7em}
+button{font:inherit;color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:max(4vw,16px)}
+.top{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff;border-bottom:4px solid var(--or)}
+.top .wrap{display:flex;align-items:center;gap:6px;overflow-x:auto;padding-block:8px;scrollbar-width:none}
+.top a{flex:none;color:#fff;text-decoration:none;padding:8px 14px;border-radius:99px;font-size:15px;min-height:44px;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.top a b{font:600 13px Kanit,sans-serif;background:#ffffff22;border-radius:99px;padding:0 8px}
+.top a[aria-current=page]{background:var(--or)}
+.top a.home{font:800 18px Kanit,sans-serif}
+.cover img{width:100%;aspect-ratio:1400/467;background:var(--pink)}
+.intro{background:var(--navy);color:#fff;padding-block:clamp(28px,5vw,52px)}
+.intro .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px;align-items:center}
+@media(max-width:760px){.intro .wrap{grid-template-columns:minmax(0,1fr)}}
+.intro h1{font-size:clamp(32px,6vw,52px);font-weight:800}
+.intro p{color:#d6dcea;font-size:18px;margin:0}
+.coin{font:800 clamp(44px,8vw,72px)/1 Kanit,sans-serif;color:#ffa165}
+.coin small{display:block;font:600 17px Sarabun,sans-serif;color:#fff;margin-top:8px}
+.sec{padding-block:clamp(28px,4vw,48px)}
+.lead{font-size:18px;max-width:65ch;color:var(--mute)}
+/* journey */
+.step{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;position:relative;padding-bottom:30px}
+.step::before{content:"";position:absolute;left:29px;top:64px;bottom:0;width:6px;background:repeating-linear-gradient(var(--or) 0 14px,transparent 14px 24px);border-radius:3px}
+.step:last-child::before{display:none}
+.dot{width:64px;height:64px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font:800 26px Kanit,sans-serif;box-shadow:0 0 0 5px var(--bg),0 0 0 8px var(--or)}
+.step h3{font-size:clamp(22px,3.4vw,28px);font-weight:800;margin-top:12px}
+.go{display:inline-flex;align-items:center;min-height:46px;background:var(--or);color:#fff;text-decoration:none;font-weight:700;border-radius:99px;padding:8px 20px;margin-top:6px}
+.go.sec2{background:transparent;color:var(--ink);border:2px solid var(--or)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:14px}
+.card{background:var(--card);border-radius:18px;padding:18px 20px;box-shadow:0 4px 0 #14213d14;border:1px solid var(--line)}
+a.card{display:block;text-decoration:none;color:inherit}
+a.card:hover{border-color:var(--or)}
+.big{display:block;font:800 clamp(32px,5vw,42px)/1.05 Kanit,sans-serif;color:var(--ol);margin:2px 0 6px}
+.pill{display:inline-block;font:600 14px Kanit,sans-serif;border-radius:99px;padding:2px 12px;background:var(--or);color:#fff;margin:0 6px 6px 0}
+.pill.l-สูง{background:#c0262f}.pill.l-กลาง{background:var(--or)}.pill.l-เฝ้าดู{background:#5b6478}
+.pill.ok{background:#2d6a4f}.pill.grey{background:#5b6478}.pill.navy{background:var(--navy)}
+.pill.open{background:#c0262f}
+.ttl{font-weight:700;font-size:18px;line-height:1.4;margin-bottom:4px}
+.meta{font-size:15px;color:var(--mute)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:12px;margin:16px 0}
+.kpis div{background:var(--card);border-radius:16px;padding:14px 16px;border:1px solid var(--line)}
+.kpis b{display:block;font:800 34px/1.1 Kanit,sans-serif;color:var(--ol)}
+.seg{display:flex;height:28px;border-radius:8px;overflow:hidden;margin:8px 0;background:var(--line)}
+.seg i{display:block;height:100%}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px}
+.legend span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;background:var(--c)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.chips button{font-size:15px;min-height:44px;padding:4px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+:root[data-theme=dark] .chips button[aria-pressed=true]{background:var(--or);border-color:var(--or)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .chips button[aria-pressed=true]{background:var(--or);border-color:var(--or)}}
+input[type=search]{font:inherit;font-size:17px;width:100%;max-width:560px;min-height:50px;padding:10px 16px;border-radius:14px;border:2px solid var(--line);background:var(--card);color:var(--ink)}
+.list{display:grid;gap:10px;margin-top:12px}
+.more{min-height:46px;margin-top:14px;padding:8px 22px;border-radius:99px;border:2px solid var(--or);background:transparent;cursor:pointer;font-weight:700}
+.track{display:flex;gap:4px;margin-top:10px;flex-wrap:wrap}
+.track span{flex:1 1 90px;font-size:13px;line-height:1.3;padding:6px 8px;border-radius:8px;background:var(--line);color:var(--mute)}
+.track span.on{background:var(--navy);color:#fff}
+.track span.x{background:#c0262f;color:#fff}
+.flag{margin-top:10px;padding:10px 14px;border-radius:12px;background:light-dark(#fff3ea,#33241b);border-left:4px solid var(--or);font-size:16px}
+details.box{background:var(--card);border:1px solid var(--line);border-radius:16px;margin:10px 0}
+details.box>summary{cursor:pointer;padding:14px 18px;list-style:none;display:block;min-height:56px}
+details.box>summary::-webkit-details-marker{display:none}
+details.box>summary .ttl::after{content:" +";color:var(--or)}
+details.box[open]>summary .ttl::after{content:" −"}
+details.box .in{padding:0 18px 16px}
+.lbl{font:600 15px Kanit,sans-serif;color:var(--ol);margin:12px 0 2px}
+.lbl:first-child{margin-top:0}
+.leads{display:grid;gap:8px;margin-top:6px}
+.leads div{border-left:3px solid var(--line);padding:2px 0 2px 12px;font-size:16px}
+.leads b{display:block}
+.copy{min-height:40px;padding:4px 14px;border-radius:99px;border:1px solid var(--or);background:transparent;cursor:pointer;font-size:14px;margin-top:6px}
+.bars{display:grid;gap:10px;margin-top:12px}
+.bars button{display:block;width:100%;text-align:left;background:none;border:0;padding:0;cursor:pointer}
+.bars .lab{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:16px}
+.bars .tr{height:22px;background:var(--line);border-radius:6px;overflow:hidden;margin-top:3px}
+.bars .tr i{display:block;height:100%;background:var(--navy)}
+.bars button[aria-pressed=true] .tr i{background:var(--or)}
+:root[data-theme=dark] .bars .tr i{background:#8fa6dd}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .bars .tr i{background:#8fa6dd}}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+td.n,th.n{text-align:right;white-space:nowrap}
+.scroll{overflow-x:auto}
+.back{min-height:44px;padding:6px 16px;border-radius:99px;border:1px solid var(--line);background:var(--card);cursor:pointer;text-decoration:none;color:inherit;display:inline-flex;align-items:center}
+.term{all:unset;cursor:help;border-bottom:2px dotted var(--or);color:inherit}
+.term:focus-visible{outline:3px solid var(--or)}
+.term.law{border-bottom-style:solid;border-bottom-color:light-dark(#b9480a,#ff9a5a)}
+.ok-i{display:inline-block;font:600 12px Kanit,sans-serif;background:#2d6a4f;color:#fff;border-radius:6px;padding:0 6px;margin:0 2px;vertical-align:1px}
+.q-i{display:inline-block;font:600 12px Kanit,sans-serif;background:#5b6478;color:#fff;border-radius:6px;padding:0 6px;margin:0 2px;vertical-align:1px}
+#tip{position:fixed;z-index:20;left:50%;bottom:16px;transform:translateX(-50%);width:min(560px,calc(100% - 32px));background:var(--navy);color:#fff;border-radius:16px;padding:14px 18px;box-shadow:0 10px 30px #0006;border-top:4px solid var(--or)}
+#tip b{font:600 18px Kanit,sans-serif;display:block}
+#tip button{position:absolute;right:8px;top:6px;width:40px;height:40px;border:0;background:none;color:#fff;font-size:24px;cursor:pointer}
+.hint{font-size:15px;color:var(--mute);background:var(--card);border:1px dashed var(--or);border-radius:12px;padding:8px 14px;margin:12px 0}
+.gl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:10px}
+.gl div{background:var(--card);border-radius:12px;padding:10px 14px;border:1px solid var(--line)}
+.gl b{font-family:Kanit,sans-serif}
+button:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+footer{background:#0d1528;color:#e8ecf4;padding:32px 0;border-top:6px solid var(--or)}
+footer p{font-size:15px;color:#c3cbe0}footer .by{font:600 18px Kanit,sans-serif;color:#fff}
+#load{padding:40px 0;font-size:18px}
+
+:root{--bg:light-dark(#fff,#111318);--card:light-dark(#fff,#1b1e26);--line:light-dark(#eceef2,#2a2f3b);--mute:light-dark(#5b6375,#aab2c3);--ink:light-dark(#141a2a,#eef1f7)}
+body{font-family:"IBM Plex Sans Thai",Sarabun,system-ui,sans-serif;padding-bottom:84px}
+h1,h2,h3,.big,.kpis b,.coin,.pill,.lbl,.dot{font-family:"IBM Plex Sans Thai",sans-serif!important}
+h2{font-size:clamp(22px,3.4vw,28px);font-weight:700;margin-top:28px}
+.top{position:fixed;top:auto;bottom:0;left:0;right:0;background:var(--card);color:var(--ink);border-top:1px solid var(--line);border-bottom:0;box-shadow:0 -4px 20px #0001}
+.top .wrap{justify-content:space-around;padding:4px 6px;gap:0}
+.top a{color:var(--mute);flex-direction:column;gap:2px;font-size:12px;padding:6px 8px;border-radius:12px;min-width:56px}
+.top a svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.top a[aria-current=page]{background:transparent;color:var(--or);font-weight:700}
+@media(min-width:900px){body{padding-bottom:0}.top{position:sticky;top:0;bottom:auto;border-top:0;border-bottom:1px solid var(--line)}.top a{flex-direction:row;font-size:15px;gap:8px}}
+.card{border-radius:20px;box-shadow:0 2px 12px #14213d12}
+.app-home{padding-top:20px}
+.hello h1{font-size:clamp(26px,5vw,38px);font-weight:700;margin:4px 0 12px}
+.banner{width:100%;border-radius:20px;aspect-ratio:1400/467}
+.stats{display:flex;gap:10px;overflow-x:auto;margin:16px -4px 0;padding:4px;scroll-snap-type:x mandatory}
+.stats a{flex:0 0 min(46%,220px);scroll-snap-align:start;text-decoration:none;color:#fff;background:var(--navy);border-radius:18px;padding:14px 16px}
+.stats a:nth-child(2){background:var(--or)}
+.stats b{display:block;font-size:28px;line-height:1.1}
+.stats span{font-size:14px;opacity:.92}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.tile{display:flex;flex-direction:column;gap:2px;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px}
+.tile svg{width:30px;height:30px;fill:none;stroke:var(--or);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-bottom:6px}
+.tile span{font-size:14px;color:var(--mute)}
+
+.fullcta{background:var(--card);border-top:1px solid var(--line);padding-block:32px;margin-top:24px}.fullcta h2{font-size:clamp(22px,3.4vw,30px)}.fullcta p{max-width:65ch;color:var(--mute)}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="เมนู"><div class="wrap" id="nav">
+ <a href="#home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/></svg><span>หน้าแรก</span></a>
+ <a href="#tor"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z M14 3v5h5"/></svg><span>ร่างสเปก</span></a>
+ <a href="#awards"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v4a4 4 0 0 1-8 0z M12 12v5 M8 20h8"/></svg><span>ใครได้งาน</span></a>
+ <a href="#budget"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10 M10 20V4 M16 20v-7 M22 20H2"/></svg><span>งบ</span></a>
+ <a href="#area"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/></svg><span>บ้านฉัน</span></a>
+ <a href="#words"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H4z M20 5h-4a2 2 0 0 0-2 2"/></svg><span>คำศัพท์</span></a>
+</div></nav>
+<main id="app"><div class="wrap" id="load">กำลังโหลดข้อมูล...</div></main>
+<div id="tip" hidden role="dialog" aria-live="polite"><button type="button" id="tipx" aria-label="ปิด">×</button><b id="tipt"></b><div id="tipd"></div></div>
+<section class="fullcta"><div class="wrap"><h2>อยากดูแบบละเอียดทุกเอกสาร</h2><p>แดชบอร์ดฉบับเต็มที่ทำไว้ตอนแรก มีข้อมูลชุดเดียวกัน จัดเรียงแบบตารางสำหรับคนที่อยากตรวจละเอียด เลือกดูย้อนหลังทีละวัน และเปิดดูเอกสารต้นทางได้ครบ</p><a class="go" href="https://pjitjeerung-jpg.github.io/chiangmai-pao-procurement/">เปิดแดชบอร์ดฉบับเต็ม ↗</a></div></section>
+<footer><div class="wrap">
+ <p class="by">จัดทำโดย จิตจีรัง ปิ่นทรายมูล สมาชิกสภาองค์การบริหารส่วนจังหวัดเชียงใหม่ อำเภอเมือง เขต 3</p>
+ <p style="color:#fff;font-weight:600">ทุกข้อเป็นข้อสังเกตหรือคำถามเพื่อการตรวจสอบตามบทบาทของสมาชิกสภา ไม่ใช่ข้อสรุปว่าหน่วยงานหรือผู้ประกอบการรายใดกระทำผิด จนกว่าจะได้รับคำชี้แจงหรือเอกสารจากหน่วยงาน</p>
+ <p>เว็บนี้จัดทำขึ้นเพื่อติดตามการใช้งบประมาณขององค์การบริหารส่วนจังหวัดเชียงใหม่ ข้อมูลทั้งหมดมาจากเอกสารที่เปิดเผยต่อสาธารณะ ได้แก่ ประกาศจัดซื้อจัดจ้างบนเว็บไซต์ อบจ.เชียงใหม่ ระบบ e-GP ของกรมบัญชีกลาง ข้อบัญญัติงบประมาณรายจ่ายประจำปี และฐานข้อมูล ACT Ai</p>
+ <p>ข้อสังเกตจัดทำโดยให้ AI ช่วยอ่านเอกสารและเปรียบเทียบกับ พ.ร.บ.การจัดซื้อจัดจ้างและการบริหารพัสดุภาครัฐ พ.ศ. 2560 ระเบียบกระทรวงการคลังที่เกี่ยวข้อง และระเบียบกระทรวงมหาดไทยว่าด้วยงบประมาณและการเงินขององค์กรปกครองส่วนท้องถิ่น โดยระบุแหล่งอ้างอิงทุกข้อ ข้อที่ยังไม่ได้ตรวจกับต้นฉบับจะกำกับไว้</p>
+</div></footer>
+<script src="home.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
