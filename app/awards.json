@@ -3784,6 +3784,17 @@
 "wtype": "ซ่อม/บำรุงรักษายานพาหนะเครื่องจักร"
 },
 {
+"pid": "69129314004",
+"title": "จ้างเหมาโครงการจัดงานเทศกาลประจำปี ของดีป่าเมื่ยง ประจำปี พ.ศ.๒๕๖๙ โดยวิธีเฉพาะเจาะจง",
+"posted": "2026-12-15",
+"method": "เฉพาะเจาะจง",
+"winner": "ออล์โซล์ อินเตอร์เนชั่นแนล",
+"price": 488000.0,
+"link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129314004&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
+"fid": "",
+"wtype": "จัดงาน/กิจกรรม/อบรม"
+},
+{
 "pid": "69129303324",
 "title": "ซื้อวัสดุเชื้อเพลิงและหล่อลื่นของฝ่ายเครื่องจักรกล ส่วนพัฒนาโครงสร้างพื้นฐาน สำนักช่าง เพื่อใช้ในการสนับสนุนเครื่องจักรกล การขุดเจาะบ่อบาดาลพื้นที่จังหวัดเชียงใหม่ ประจำปีงบประมาณ พ.ศ. ๒๕๗๐ ครั้งที่ ๕ โดยวิธีเฉพาะเจาะจง",
 "posted": "2026-12-17",
@@ -3793,5 +3804,38 @@
 "link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129303324&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
 "fid": "S02 M02",
 "wtype": "น้ำมันเชื้อเพลิง"
+},
+{
+"pid": "69129327166",
+"title": "จ้างเหมาปรับปรุงห้องน้ำภายนอกอาคารสำนักงาน ของโรงพยาบาลส่งเสริมสุขภาพตำบลบ้านป่าเหมือด โดยวิธีเฉพาะเจาะจง",
+"posted": "2026-12-17",
+"method": "เฉพาะเจาะจง",
+"winner": "นายศักดิ์ชัย คำอินต๊ะ",
+"price": 99250.0,
+"link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129327166&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
+"fid": "",
+"wtype": "อาคาร/ไฟฟ้า/ก่อสร้างอื่น"
+},
+{
+"pid": "69129320369",
+"title": "ซื้อจัดซื้อเวชภัณฑ์ยา 3 รายการ โดยวิธีเฉพาะเจาะจง",
+"posted": "2026-12-18",
+"method": "เฉพาะเจาะจง",
+"winner": "ซีฟาม",
+"price": 5430.0,
+"link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129320369&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
+"fid": "",
+"wtype": "ยา/เวชภัณฑ์/วัสดุการแพทย์"
+},
+{
+"pid": "69129305404",
+"title": "ซื้อจัดซื้อเวชภัณฑ์ยา 7 รายการ โดยวิธีเฉพาะเจาะจง",
+"posted": "2026-12-18",
+"method": "เฉพาะเจาะจง",
+"winner": "พรีเมด ฟาร์มา พลัส",
+"price": 36700.0,
+"link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129305404&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
+"fid": "",
+"wtype": "ยา/เวชภัณฑ์/วัสดุการแพทย์"
 }
 ]
