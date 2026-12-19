@@ -184,13 +184,12 @@ section.ch,#s0,#top91{scroll-margin-top:56px}
 .gm th{text-align:left;font-weight:700;padding:4px 6px;vertical-align:bottom;line-height:1.3}
 .gm tbody th{line-height:1.5;font-size:14px;position:sticky;left:0;background:var(--bg);min-width:9.5em;max-width:13em;z-index:1}
 .gm td{min-width:5.2em;height:52px;border-radius:8px;text-align:center;background:var(--panel);padding:4px;line-height:1.3}
-.gm td[style*="--a"]{background:color-mix(in srgb,var(--win) calc(var(--a)*100%),var(--panel))}
-.gm td[style*="--a"] .cw{color:#fff}
-.gm td.home{box-shadow:inset 0 0 0 3px var(--ink)}
-.gm .cw{display:block;font-size:15px}.gm .cl{display:block;font-size:12.5px;color:var(--mute)}.gm td[style*="--a"] .cl{color:#fff;opacity:.9}
+.gm td.wl .cw,.gm td.wl .cl{color:#fff;opacity:1}
+.gm td.home{box-shadow:0 0 0 3px var(--ink)}
+.gm .cw{display:block;font-size:15px}.gm .cl{display:block;font-size:12.5px;color:var(--mute)}
 .gm .cn{color:var(--line)}
 .gm td.num{background:transparent;font-size:16px;min-width:4em}
-.sw{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:4px}.sw.w{background:var(--win)}.sw.l{background:var(--panel);border:1px solid var(--line)}.sw.h{box-shadow:inset 0 0 0 2px var(--ink)}
+.sw{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:4px}.sw.w{background:var(--win)}.sw.l{background:var(--lose)}.sw.h{box-shadow:inset 0 0 0 2px var(--ink)}
 #g2Seg{flex-wrap:wrap;border-radius:18px}
 .rot{display:grid;grid-template-columns:4.5em minmax(0,1fr);gap:8px;align-items:center;margin:8px 0}
 .rot .rm{font-size:14px;color:var(--mute)}
@@ -316,7 +315,7 @@ section.ch,#s0,#top91{scroll-margin-top:56px}
 <div class="seg" role="group" aria-label="เลือกกลุ่ม" id="g2Seg"></div>
 <p id="g2Note" style="margin:6px 0 0"></p>
 <div class="tw"><table class="gm" id="g2Tb"></table></div>
-<p class="small" style="color:var(--mute)"><span class="sw w"></span> ชนะ (ยิ่งเข้มยิ่งชนะมาก) · <span class="sw l"></span> ยื่นแล้วแพ้ · <span class="sw h"></span> กรอบเข้ม = อำเภอที่บริษัทตั้งอยู่ (ACT Ai) · “ถ้าแข่งกันปกติ” = จำนวนงานที่น่าจะชนะถ้าผู้ยื่นทุกรายมีโอกาสเท่ากัน (1 ใน จำนวนผู้ยื่นของแต่ละงาน)</p>
+<p class="small" style="color:var(--mute)"><span class="sw w"></span> ชนะ · <span class="sw l"></span> แพ้ (ช่องที่มีทั้งสองอย่าง แบ่งสีตามสัดส่วน) · <span class="sw h"></span> กรอบเข้ม = อำเภอที่บริษัทตั้งอยู่ (ACT Ai) · “ถ้าแข่งกันปกติ” = จำนวนงานที่น่าจะชนะถ้าผู้ยื่นทุกรายมีโอกาสเท่ากัน (1 ใน จำนวนผู้ยื่นของแต่ละงาน)</p>
 </div>
 </section>
 
@@ -362,7 +361,7 @@ let gi=G.indexOf(big[0]);
 $('g2Seg').innerHTML=G.map((g,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===gi}">${esc(lab(g))}</button>`).join('');
 function g2(){const g=G[gi];const mw=Math.max(1,...g.rows.flatMap(r=>r[2].map(c=>c[0])));
 $('g2Note').innerHTML=`<b>${fmt(g.n)} งาน ${fmtM(g.v)} ล้านบาท</b> ที่มีคนในกลุ่มนี้ยื่น · <b>${fmt(g.closed)} งาน</b> ผู้ยื่นทุกรายเป็นคนในกลุ่มนี้เอง`;
-$('g2Tb').innerHTML=`<thead><tr><th>บริษัท</th>${g.cols.map((a,i)=>`<th>อ.${esc(a)}<br><span class="small">${fmt(g.colN[i])} งาน</span></th>`).join('')}<th>ชนะจริง</th><th>ถ้าแข่งกันปกติ</th></tr></thead><tbody>${g.rows.map(([n,a,cells,nb,nw,ex])=>`<tr><th>${sn(n)}<br><span class="small">ตั้งอยู่ ${a?'อ.'+esc(a):'❓'}</span></th>${cells.map(([w,l],i)=>`<td class="${g.cols[i]===a?'home':''}" style="${w?`--a:${(0.25+0.75*w/mw).toFixed(2)}`:''}">${w?`<b class="cw">ชนะ ${w}</b>`:''}${l?`<span class="cl">แพ้ ${l}</span>`:''}${!w&&!l?'<span class="cn">–</span>':''}</td>`).join('')}<td class="num"><b>${fmt(nw)}</b></td><td class="num">${fmt(Math.round(ex))}</td></tr>`).join('')}</tbody>`}
+$('g2Tb').innerHTML=`<thead><tr><th>บริษัท</th>${g.cols.map((a,i)=>`<th>อ.${esc(a)}<br><span class="small">${fmt(g.colN[i])} งาน</span></th>`).join('')}<th>ชนะจริง</th><th>ถ้าแข่งกันปกติ</th></tr></thead><tbody>${g.rows.map(([n,a,cells,nb,nw,ex])=>`<tr><th>${sn(n)}<br><span class="small">ตั้งอยู่ ${a?'อ.'+esc(a):'❓'}</span></th>${cells.map(([w,l],i)=>{const t=w+l,p=t?Math.round(w/t*100):0;return `<td class="${g.cols[i]===a?'home':''}${t?' wl':''}" style="${t?`background:linear-gradient(to right,var(--win) ${p}%,var(--lose) ${p}%)`:''}">${w?`<b class="cw">ชนะ ${w}</b>`:''}${l?`<span class="cl">แพ้ ${l}</span>`:''}${!t?'<span class="cn">–</span>':''}</td>`}).join('')}<td class="num"><b>${fmt(nw)}</b></td><td class="num">${fmt(Math.round(ex))}</td></tr>`).join('')}</tbody>`}
 document.querySelectorAll('#g2Seg button').forEach(b=>b.addEventListener('click',()=>{gi=+b.dataset.i;document.querySelectorAll('#g2Seg button').forEach(x=>x.setAttribute('aria-pressed',x===b));g2()}));g2();
 // 3
 const wg=G.find(g=>g.cols.length===1)||G[G.length-1];const ws=[...new Set(wg.seq.map(s=>s[2]))];
