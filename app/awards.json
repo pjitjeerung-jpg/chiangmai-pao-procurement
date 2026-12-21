@@ -3795,6 +3795,28 @@
 "wtype": "จัดงาน/กิจกรรม/อบรม"
 },
 {
+"pid": "69129341964",
+"title": "ซื้อวัสดุยานพาหนะและขนส่ง สำหรับเครื่องจักรกล จำนวน 4 คัน โดยวิธีเฉพาะเจาะจง",
+"posted": "2026-12-15",
+"method": "เฉพาะเจาะจง",
+"winner": "เอเค ออโต้พาร์ทแอนด์เซอร์วิส",
+"price": 456809.75,
+"link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129341964&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
+"fid": "S12",
+"wtype": "ครุภัณฑ์/วัสดุสำนักงาน/ยานพาหนะ"
+},
+{
+"pid": "69129341973",
+"title": "ซื้อวัสดุยานพาหนะและขนส่ง สำหรับเครื่องจักรกล จำนวน 2 คัน โดยวิธีเฉพาะเจาะจง",
+"posted": "2026-12-15",
+"method": "เฉพาะเจาะจง",
+"winner": "เอเค ออโต้พาร์ทแอนด์เซอร์วิส",
+"price": 467924.91,
+"link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129341973&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
+"fid": "S12",
+"wtype": "ครุภัณฑ์/วัสดุสำนักงาน/ยานพาหนะ"
+},
+{
 "pid": "69129303324",
 "title": "ซื้อวัสดุเชื้อเพลิงและหล่อลื่นของฝ่ายเครื่องจักรกล ส่วนพัฒนาโครงสร้างพื้นฐาน สำนักช่าง เพื่อใช้ในการสนับสนุนเครื่องจักรกล การขุดเจาะบ่อบาดาลพื้นที่จังหวัดเชียงใหม่ ประจำปีงบประมาณ พ.ศ. ๒๕๗๐ ครั้งที่ ๕ โดยวิธีเฉพาะเจาะจง",
 "posted": "2026-12-17",
@@ -3815,6 +3837,17 @@
 "link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129327166&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
 "fid": "",
 "wtype": "อาคาร/ไฟฟ้า/ก่อสร้างอื่น"
+},
+{
+"pid": "69119519329",
+"title": "ซื้อการจัดซื้อวัสดุก่อสร้างซ่อมแซมบำรุงทางเข้าศูนย์เก็บวัสดุองค์การบริหารส่วนจังหวัดเชียงใหม่ บ้านบนนา หมู่ที่ ๑๔ ตำบลช่างเคิ่ง อำเภอแม่แจ่ม จังหวัดเชียงใหม่ (ประเภทยางอิมัลชันแอสฟัลต์ชนิดถัง) ครั้งที่ ๒ โดยวิธีเฉพาะเจาะจง",
+"posted": "2026-12-17",
+"method": "เฉพาะเจาะจง",
+"winner": "ศรทรัพย์พาณิชย์",
+"price": 499800.0,
+"link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69119519329&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
+"fid": "S06 M01",
+"wtype": "วัสดุก่อสร้าง/ซ่อมบำรุงทาง"
 },
 {
 "pid": "69129320369",
