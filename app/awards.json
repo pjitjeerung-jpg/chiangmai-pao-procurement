@@ -3881,5 +3881,60 @@
 "link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129333601&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
 "fid": "S02 M02",
 "wtype": "น้ำมันเชื้อเพลิง"
+},
+{
+"pid": "69129362839",
+"title": "ซื้อวัสดุวิทยาศาสตร์หรือการแพทย์ จำนวน 8 รายการ โดยวิธีเฉพาะเจาะจง",
+"posted": "2026-12-18",
+"method": "เฉพาะเจาะจง",
+"winner": "ดีกู๊ดส์ ซัพพลาย",
+"price": 11950.0,
+"link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129362839&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
+"fid": "",
+"wtype": "ยา/เวชภัณฑ์/วัสดุการแพทย์"
+},
+{
+"pid": "69129361188",
+"title": "จ้างเหมาจัดทำป้ายประชาสัมพันธ์(ป้ายโรลอัพ) โครงการพัฒนาศักยภาพแกนนำสุขภาพ โดยวิธีเฉพาะเจาะจง",
+"posted": "2026-12-18",
+"method": "เฉพาะเจาะจง",
+"winner": "นิดโฆษณา",
+"price": 13200.0,
+"link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129361188&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
+"fid": "",
+"wtype": "จัดงาน/กิจกรรม/อบรม"
+},
+{
+"pid": "69129363908",
+"title": "ซื้องานจัดซื้อวัสดุน้ำมันเชื้อเพลิงสำหรับใช้ในการผลิตแอสฟัลต์คอนกรีตและงานซ่อมบำรุงทางจัดเก็บ ณ โรงผสมแอสฟัลต์คอนกรีตองค์การบริหารส่วนจังหวัดเชียงใหม่ บ้านสหกรณ์นิคมแม่ริม หมู่ที่ 5 ตำบลห้วยทราย อำเภอแม่ริม จังหวัดเชียงใหม่ ประจำปีงบประมาณ 2570 ครั้งที่ 5",
+"posted": "2026-12-21",
+"method": "อื่นๆ",
+"winner": "สุขุมเซอร์วิส",
+"price": 492375.0,
+"link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129363908&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
+"fid": "",
+"wtype": "น้ำมันเชื้อเพลิง"
+},
+{
+"pid": "69129367333",
+"title": "ซื้อการจัดซื้อน้ำมันเชื้อเพลิงเพื่อสำรองใช้ในงานซ่อมบำรุงทาง โดยจัดเก็บ ณ ศูนย์ซ่อมบำรุงทางฝ่ายก่อสร้างและซ่อมบำรุง ตำบลดอนแก้ว อำเภอแม่ริม จังหวัดเชียงใหม่ ประจำปีงบประมาณ 2570 ครั้งที่ 12 โดยวิธีเฉพาะเจาะจง",
+"posted": "2026-12-21",
+"method": "เฉพาะเจาะจง",
+"winner": "สุขุมเซอร์วิส",
+"price": 472680.0,
+"link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129367333&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
+"fid": "S04 M02",
+"wtype": "น้ำมันเชื้อเพลิง"
+},
+{
+"pid": "69129342722",
+"title": "ซื้อวัสดุและอุปกรณ์ไฟฟ้า เพื่อใช้ในการซ่อมแซมและแก้ไขระบบไฟฟ้าภายในโรงจอดรถอาคารบรรเทาสาธารณภัยของฝ่ายช่างสุขาภิบาล ส่วนพัฒนาโครงสร้างพื้นฐาน สำนักช่าง องค์การบริหารส่วนจังหวัดเชียงใหม่ จำนวน ๒๖ รายการ โดยวิธีเฉพาะเจาะจง",
+"posted": "2026-12-21",
+"method": "เฉพาะเจาะจง",
+"winner": "เอ็นทู เอ็นจิเนียริ่ง เซนเตอร์",
+"price": 210750.0,
+"link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129342722&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
+"fid": "",
+"wtype": "ซ่อม/บำรุงรักษายานพาหนะเครื่องจักร"
 }
 ]
