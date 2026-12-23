@@ -1298,5 +1298,135 @@
   "url": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129079379&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
   "goto": "",
   "lid": "L130"
+ },
+ {
+  "date": "2026-12-23",
+  "iid": "EB-REPAIR-2569#1",
+  "kind": "เอกสารที่ควรขอ",
+  "title": "เอกสารประกวดราคาฉบับจริง + บันทึกผลพิจารณาความเห็นร่าง TOR",
+  "detail": "เทียบกับร่าง 15 ธ.ค. ข้อ 4.11.1 และ 4.11.16",
+  "url": "https://process5.gprocurement.go.th/egp-template-service/dwnt/view-pdf-file?templateId=8d47fbd8-58fd-4e64-822b-7a7c4c5bbee5",
+  "goto": "",
+  "lid": "L131"
+ },
+ {
+  "date": "2026-12-23",
+  "iid": "EB-REPAIR-2569#1",
+  "kind": "โครงการเปรียบเทียบ",
+  "title": "ข้อสังเกตร่าง TOR เดิม",
+  "detail": "9 ประเด็น",
+  "url": "",
+  "goto": "CM-REPAIR-2569",
+  "lid": "L132"
+ },
+ {
+  "date": "2026-12-23",
+  "iid": "PLAN-SOLARPOLE-2570#1",
+  "kind": "เอกสารต้นทาง",
+  "title": "ประกาศแผนจัดซื้อ 22 ธ.ค. 69",
+  "detail": "28,000,000 บาท 400 ชุด คาดว่าประกาศ ม.ค. 70",
+  "url": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=M69120018689&templateType=P0&temp_Announ=P&temp_itemNo=&seqNo=",
+  "goto": "",
+  "lid": "L133"
+ },
+ {
+  "date": "2026-12-23",
+  "iid": "PLAN-SOLARPOLE-2570#1",
+  "kind": "เอกสารต้นทาง",
+  "title": "ข้อบัญญัติงบประมาณ 2570",
+  "detail": "รายการ 4. ชุดเสาไฟฟ้าแบบยืดหดได้ 7,000,000 บาท",
+  "url": "https://www.chiangmaipao.go.th/view_pr_news.php?id=5844",
+  "goto": "",
+  "lid": "L134"
+ },
+ {
+  "date": "2026-12-23",
+  "iid": "PLAN-SOLARPOLE-2570#2",
+  "kind": "เอกสารต้นทาง",
+  "title": "ข้อบัญญัติงบประมาณ 2569",
+  "detail": "รายการ 2. ชุดเสาไฟฟ้าแบบยืดหดได้ 4,900,000 บาท",
+  "url": "https://www.chiangmaipao.go.th/view_pr_news.php?id=501",
+  "goto": "",
+  "lid": "L135"
+ },
+ {
+  "date": "2026-12-23",
+  "iid": "EB-BEV-2570#1",
+  "kind": "เอกสารต้นทาง",
+  "title": "แผน BEV 4 คัน",
+  "detail": "4,196,000 บาท",
+  "url": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=M69120018630&templateType=P0&temp_Announ=P&temp_itemNo=&seqNo=",
+  "goto": "",
+  "lid": "L136"
+ },
+ {
+  "date": "2026-12-23",
+  "iid": "EB-BEV-2570#2",
+  "kind": "เอกสารต้นทาง",
+  "title": "แผน BEV 2 คัน",
+  "detail": "4,799,800 บาท",
+  "url": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=M69120018191&templateType=P0&temp_Announ=P&temp_itemNo=&seqNo=",
+  "goto": "",
+  "lid": "L137"
+ },
+ {
+  "date": "2026-12-23",
+  "iid": "EB-BEV-2570#1",
+  "kind": "เอกสารที่ควรขอ",
+  "title": "มติสภาเรื่องโอนงบหรือเอกสารเงินอุดหนุน",
+  "detail": "ที่มาของเงินซื้อรถไฟฟ้า",
+  "url": "",
+  "goto": "",
+  "lid": "L138"
+ },
+ {
+  "date": "2026-12-23",
+  "iid": "W2-SEL-DEC22-2570#1",
+  "kind": "เอกสารต้นทาง",
+  "title": "ผู้ชนะ ขุนกลาง–ขุนวาง (69119497615)",
+  "detail": "",
+  "url": "https://process5.gprocurement.go.th/egp-agpc01-web/common/download/69119497615/b7f43f41-c34e-4300-a1d2-a3d3616e20dc",
+  "goto": "",
+  "lid": "L139"
+ },
+ {
+  "date": "2026-12-23",
+  "iid": "W2-SEL-DEC22-2570#1",
+  "kind": "เอกสารต้นทาง",
+  "title": "ผู้ชนะ บนนา–ห้วยส้มป่อยใหม่ (69119488989)",
+  "detail": "",
+  "url": "https://process5.gprocurement.go.th/egp-agpc01-web/common/download/69119488989/9e109b2b-1abe-489e-b618-9e0772d5a8b0",
+  "goto": "",
+  "lid": "L140"
+ },
+ {
+  "date": "2026-12-23",
+  "iid": "W2-SEL-DEC22-2570#3",
+  "kind": "เอกสารต้นทาง",
+  "title": "ผู้ชนะ น้ำรู–ถ้ำง๊อบ (69119490193)",
+  "detail": "",
+  "url": "https://process5.gprocurement.go.th/egp-agpc01-web/common/download/69119490193/9707fdf9-0c32-43f4-a5bc-d55a9396aeb2",
+  "goto": "",
+  "lid": "L141"
+ },
+ {
+  "date": "2026-12-23",
+  "iid": "W2-SEL-DEC22-2570#2",
+  "kind": "เอกสารต้นทาง",
+  "title": "ข้อบัญญัติงบประมาณ 2570",
+  "detail": "บ้านบนนา–ห้วยส้มป่อย 500,000 บาท",
+  "url": "https://www.chiangmaipao.go.th/view_pr_news.php?id=5844",
+  "goto": "",
+  "lid": "L142"
+ },
+ {
+  "date": "2026-12-23",
+  "iid": "W2-SEL-DEC22-2570#1",
+  "kind": "เอกสารที่ควรขอ",
+  "title": "รายงานขอจ้าง 11 ธ.ค. 69 (ข้อ 22)",
+  "detail": "เหตุผลเร่งด่วนและรายชื่อผู้ได้รับเชิญ",
+  "url": "",
+  "goto": "",
+  "lid": "L143"
  }
 ]

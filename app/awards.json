@@ -3905,6 +3905,28 @@
 "wtype": "จัดงาน/กิจกรรม/อบรม"
 },
 {
+"pid": "69129284222",
+"title": "ซื้อวัสดุวิทยาศาสตร์และการแพทย์ จำนวน ๔๗ รายการ โดยวิธีเฉพาะเจาะจง",
+"posted": "2026-12-18",
+"method": "เฉพาะเจาะจง",
+"winner": "เอวานิ เฮลท์แคร์ แอนด์ ซัพพลาย",
+"price": 87725.0,
+"link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129284222&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
+"fid": "",
+"wtype": "ยา/เวชภัณฑ์/วัสดุการแพทย์"
+},
+{
+"pid": "69129347372",
+"title": "จ้างเหมาจัดทำตรายาง จำนวน ๑๗ รายการ เพื่อใช้ในการปฏิบัติงานของเจ้าหน้าที่กองการเจ้าหน้าที่ องค์การบริหารส่วนจังหวัดเชียงใหม่ โดยวิธีเฉพาะเจาะจง",
+"posted": "2026-12-18",
+"method": "เฉพาะเจาะจง",
+"winner": "ตุ๊กตาบล็อก",
+"price": 11150.0,
+"link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129347372&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
+"fid": "",
+"wtype": "อื่นๆ"
+},
+{
 "pid": "69129363908",
 "title": "ซื้องานจัดซื้อวัสดุน้ำมันเชื้อเพลิงสำหรับใช้ในการผลิตแอสฟัลต์คอนกรีตและงานซ่อมบำรุงทางจัดเก็บ ณ โรงผสมแอสฟัลต์คอนกรีตองค์การบริหารส่วนจังหวัดเชียงใหม่ บ้านสหกรณ์นิคมแม่ริม หมู่ที่ 5 ตำบลห้วยทราย อำเภอแม่ริม จังหวัดเชียงใหม่ ประจำปีงบประมาณ 2570 ครั้งที่ 5",
 "posted": "2026-12-21",
@@ -3936,5 +3958,49 @@
 "link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129342722&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
 "fid": "",
 "wtype": "ซ่อม/บำรุงรักษายานพาหนะเครื่องจักร"
+},
+{
+"pid": "69129401696",
+"title": "ซื้อจัดซื้อเวชภัณฑ์ยา 6 รายการ โดยวิธีเฉพาะเจาะจง",
+"posted": "2026-12-22",
+"method": "เฉพาะเจาะจง",
+"winner": "ที.แมน ฟาร์มาซูติคอล",
+"price": 24670.0,
+"link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129401696&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
+"fid": "",
+"wtype": "ยา/เวชภัณฑ์/วัสดุการแพทย์"
+},
+{
+"pid": "69129397000",
+"title": "ซื้อวัสดุไฟฟ้าและวิทยุ โดยวิธีเฉพาะเจาะจง",
+"posted": "2026-12-22",
+"method": "เฉพาะเจาะจง",
+"winner": "แม็กซิมั่ม มิวสิคแอนด์ซาวด์",
+"price": 7800.0,
+"link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129397000&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
+"fid": "",
+"wtype": "อื่นๆ"
+},
+{
+"pid": "69129343680",
+"title": "จ้างบำรุงรักษาและซ่อมแซมรถซ่อมถนนอเนกประสงค์ ยี่ห้อ HINO รุ่น FG๑JM ทะเบียน ชม.๘๒-๖๔๖๒ โดยวิธีเฉพาะเจาะจง",
+"posted": "2026-12-22",
+"method": "เฉพาะเจาะจง",
+"winner": "เอ็มแอนด์เจแมชชีนเนอรี่",
+"price": 95583.1,
+"link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129343680&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
+"fid": "",
+"wtype": "ซ่อม/บำรุงรักษายานพาหนะเครื่องจักร"
+},
+{
+"pid": "69129394040",
+"title": "ซื้อวัสดุเชื้อเพลิงและหล่อลื่นของฝ่ายเครื่องจักรกล ส่วนพัฒนาโครงสร้างพื้นฐาน สำนักช่าง เพื่อใช้ในการสนับสนุนเครื่องจักรกล ภายในพื้นที่จังหวัดเชียงใหม่ ประจำปีงบประมาณ พ.ศ.๒๕๗๐ ครั้งที่ ๒๑ โดยวิธีเฉพาะเจาะจง",
+"posted": "2026-12-22",
+"method": "เฉพาะเจาะจง",
+"winner": "นอร์ธเทิร์น เชียงใหม่ออยล์",
+"price": 472680.0,
+"link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129394040&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
+"fid": "S02 M02",
+"wtype": "น้ำมันเชื้อเพลิง"
 }
 ]
