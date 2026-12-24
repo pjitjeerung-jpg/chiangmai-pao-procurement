@@ -3960,6 +3960,17 @@
 "wtype": "ซ่อม/บำรุงรักษายานพาหนะเครื่องจักร"
 },
 {
+"pid": "69129405506",
+"title": "จ้างบำรุงรักษาและซ่อมแซมครุภัณฑ์กีฬา โดยวิธีเฉพาะเจาะจง",
+"posted": "2026-12-21",
+"method": "เฉพาะเจาะจง",
+"winner": "ซีเอสบี ฟิตเนส",
+"price": 17000.0,
+"link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129405506&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
+"fid": "",
+"wtype": "ซ่อม/บำรุงรักษายานพาหนะเครื่องจักร"
+},
+{
 "pid": "69129401696",
 "title": "ซื้อจัดซื้อเวชภัณฑ์ยา 6 รายการ โดยวิธีเฉพาะเจาะจง",
 "posted": "2026-12-22",
@@ -4002,5 +4013,27 @@
 "link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129394040&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
 "fid": "S02 M02",
 "wtype": "น้ำมันเชื้อเพลิง"
+},
+{
+"pid": "69129308228",
+"title": "จ้างเหมาดำเนินการโครงการจัดงานศิลปหัตถกรรมไม้แกะสลักบ้านถวาย ครั้งที่ 36 ประจำปีงบประมาณ พ.ศ.2570 โดยวิธีเฉพาะเจาะจง",
+"posted": "2026-12-23",
+"method": "เฉพาะเจาะจง",
+"winner": "ไอเลิฟฟลาวเวอร์",
+"price": 500000.0,
+"link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129308228&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
+"fid": "",
+"wtype": "จัดงาน/กิจกรรม/อบรม"
+},
+{
+"pid": "69129360138",
+"title": "จ้างจัดงานรัฐพิธีวัน ?สมเด็จพระเจ้าตากสินมหาราช? โดยวิธีเฉพาะเจาะจง",
+"posted": "2026-12-23",
+"method": "เฉพาะเจาะจง",
+"winner": "เยส กู๊ดไอเดีย",
+"price": 323077.0,
+"link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129360138&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
+"fid": "",
+"wtype": "จัดงาน/กิจกรรม/อบรม"
 }
 ]
