@@ -3971,6 +3971,17 @@
 "wtype": "ซ่อม/บำรุงรักษายานพาหนะเครื่องจักร"
 },
 {
+"pid": "69129436646",
+"title": "จ้างบำรุงรักษาและซ่อมแซมครุภัณฑ์คอมพิวเตอร์ จำนวน ๑ รายการ โดยวิธีเฉพาะเจาะจง",
+"posted": "2026-12-21",
+"method": "เฉพาะเจาะจง",
+"winner": "สปีด ซีเอ็ม",
+"price": 6000.0,
+"link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129436646&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
+"fid": "",
+"wtype": "ซ่อม/บำรุงรักษายานพาหนะเครื่องจักร"
+},
+{
 "pid": "69129401696",
 "title": "ซื้อจัดซื้อเวชภัณฑ์ยา 6 รายการ โดยวิธีเฉพาะเจาะจง",
 "posted": "2026-12-22",
@@ -4035,5 +4046,38 @@
 "link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129360138&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
 "fid": "",
 "wtype": "จัดงาน/กิจกรรม/อบรม"
+},
+{
+"pid": "69129441405",
+"title": "ซื้อวัสดุคอมพิวเตอร์ โดยวิธีเฉพาะเจาะจง",
+"posted": "2026-12-23",
+"method": "เฉพาะเจาะจง",
+"winner": "ที เอ็น บี ปริ้นเตอร์เซอร์วิส",
+"price": 7600.0,
+"link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129441405&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
+"fid": "",
+"wtype": "ครุภัณฑ์/วัสดุสำนักงาน/ยานพาหนะ"
+},
+{
+"pid": "69129382953",
+"title": "ซื้อก๊าซหุงต้ม จำนวน 1 ถัง โดยวิธีเฉพาะเจาะจง",
+"posted": "2026-12-24",
+"method": "เฉพาะเจาะจง",
+"winner": "นายเรวัตร คำภีระ",
+"price": 500.0,
+"link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129382953&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
+"fid": "",
+"wtype": "อื่นๆ"
+},
+{
+"pid": "69129126323",
+"title": "จ้างเหมาบริการบุคคลภายนอก ทำความสะอาดสถานที่ราชการ ประจำปีงบประมาณ พ.ศ.2570 ประจำเดือนธันวาคม พ.ศ. 2569 (ตั้งแต่วันที่ 1 - 31 ธันวาคม 2569) โดยวิธีเฉพาะเจาะจง",
+"posted": "2026-12-24",
+"method": "เฉพาะเจาะจง",
+"winner": "เชียงใหม่นอเทอร์เซล แอนด์ เซอร์วิส",
+"price": 427893.0,
+"link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129126323&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
+"fid": "",
+"wtype": "จ้างเหมาบริการ/เช่า"
 }
 ]

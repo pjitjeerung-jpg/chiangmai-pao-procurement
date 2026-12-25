@@ -1558,5 +1558,105 @@
   "url": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129308228&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
   "goto": "",
   "lid": "L156"
+ },
+ {
+  "date": "2026-12-25",
+  "iid": "TOR-CRANEWELL-2568#1",
+  "kind": "เอกสารต้นทาง",
+  "title": "ข้อบัญญัติงบประมาณ 2568",
+  "detail": "ค้นแล้วไม่พบรายการรถเครน",
+  "url": "https://www.chiangmaipao.go.th/view_pr_news.php?id=516",
+  "goto": "",
+  "lid": "L157"
+ },
+ {
+  "date": "2026-12-25",
+  "iid": "TOR-CRANEWELL-2568#1",
+  "kind": "เอกสารที่ควรขอ",
+  "title": "มติสภาเรื่องโอนตั้งจ่ายรายการใหม่ / กันเงินปี 68",
+  "detail": "ที่มาของเงิน 8,600,000 บาท",
+  "url": "",
+  "goto": "",
+  "lid": "L158"
+ },
+ {
+  "date": "2026-12-25",
+  "iid": "TOR-CRANEWELL-2568#2",
+  "kind": "เอกสารต้นทาง",
+  "title": "ร่าง TOR (zip)",
+  "detail": "หน้า 1, 7, 10",
+  "url": "https://process5.gprocurement.go.th/egp-upload-service/v1/downloadFileTest?fileId=d5bc2701a4fb4a6da589b9a8af74f7be",
+  "goto": "",
+  "lid": "L159"
+ },
+ {
+  "date": "2026-12-25",
+  "iid": "TOR-CRANEWELL-2568#2",
+  "kind": "โครงการเปรียบเทียบ",
+  "title": "รถบริการซ่อม 2 คัน (เงินปี 68 เหมือนกัน)",
+  "detail": "บังคับหนังสือแต่งตั้งตัวแทนเหมือนกัน",
+  "url": "",
+  "goto": "CM-REPAIR-2569",
+  "lid": "L160"
+ },
+ {
+  "date": "2026-12-25",
+  "iid": "W2-SEL-DEC24-2570#1",
+  "kind": "เอกสารต้นทาง",
+  "title": "ผู้ชนะ ปู่หมื่น–ห้วยบอน (69129002045)",
+  "detail": "",
+  "url": "https://process5.gprocurement.go.th/egp-agpc01-web/common/download/69129002045/3bb37bcf-a586-4ea0-9c10-322b2ec402a4",
+  "goto": "",
+  "lid": "L161"
+ },
+ {
+  "date": "2026-12-25",
+  "iid": "W2-SEL-DEC24-2570#1",
+  "kind": "เอกสารต้นทาง",
+  "title": "ผู้ชนะ ห้วยไก่ป่า–สบลาน (69119558279)",
+  "detail": "",
+  "url": "https://process5.gprocurement.go.th/egp-agpc01-web/common/download/69119558279/62f5758e-5668-4074-9413-8eb0c82ed649",
+  "goto": "",
+  "lid": "L162"
+ },
+ {
+  "date": "2026-12-25",
+  "iid": "W2-SEL-DEC24-2570#1",
+  "kind": "เอกสารต้นทาง",
+  "title": "ผู้ชนะ แม่ทะลบ–หนองป่าซาง (69129077880)",
+  "detail": "",
+  "url": "https://process5.gprocurement.go.th/egp-agpc01-web/common/download/69129077880/57e93b3d-f508-46f9-8b57-a0d4d9944b6e",
+  "goto": "",
+  "lid": "L163"
+ },
+ {
+  "date": "2026-12-25",
+  "iid": "W2-SEL-DEC24-2570#1",
+  "kind": "เอกสารต้นทาง",
+  "title": "ผู้ชนะ เด่นฮ่อม–ยั้งเมิน (69129049733)",
+  "detail": "",
+  "url": "https://process5.gprocurement.go.th/egp-agpc01-web/common/download/69129049733/e195484b-73e1-4107-8bcc-5621d8d54200",
+  "goto": "",
+  "lid": "L164"
+ },
+ {
+  "date": "2026-12-25",
+  "iid": "W2-SEL-DEC24-2570#2",
+  "kind": "โครงการเปรียบเทียบ",
+  "title": "งานห้วยบอน ต.ค. 69",
+  "detail": "ชุดผู้ยื่นเดียวกัน",
+  "url": "",
+  "goto": "EB-HUAYBON-2570",
+  "lid": "L165"
+ },
+ {
+  "date": "2026-12-25",
+  "iid": "W2-SEL-DEC24-2570#1",
+  "kind": "เอกสารต้นทาง",
+  "title": "ข้อบัญญัติงบประมาณ 2570",
+  "detail": "สายปู่หมื่น/สบลาน/หนองป่าซาง",
+  "url": "https://www.chiangmaipao.go.th/view_pr_news.php?id=5844",
+  "goto": "",
+  "lid": "L166"
  }
 ]
