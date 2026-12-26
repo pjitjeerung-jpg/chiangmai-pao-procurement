@@ -3927,6 +3927,17 @@
 "wtype": "อื่นๆ"
 },
 {
+"pid": "69129168601",
+"title": "ซื้อเวชภัณฑ์ยา ไม่มีในรายการที่องค์การเภสัชกรรมผลิตออกจำหน่าย จำนวน 3 รายการ โดยวิธีเฉพาะเจาะจง",
+"posted": "2026-12-18",
+"method": "เฉพาะเจาะจง",
+"winner": "ยูนีซัน",
+"price": 11738.0,
+"link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129168601&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
+"fid": "",
+"wtype": "ยา/เวชภัณฑ์/วัสดุการแพทย์"
+},
+{
 "pid": "69129363908",
 "title": "ซื้องานจัดซื้อวัสดุน้ำมันเชื้อเพลิงสำหรับใช้ในการผลิตแอสฟัลต์คอนกรีตและงานซ่อมบำรุงทางจัดเก็บ ณ โรงผสมแอสฟัลต์คอนกรีตองค์การบริหารส่วนจังหวัดเชียงใหม่ บ้านสหกรณ์นิคมแม่ริม หมู่ที่ 5 ตำบลห้วยทราย อำเภอแม่ริม จังหวัดเชียงใหม่ ประจำปีงบประมาณ 2570 ครั้งที่ 5",
 "posted": "2026-12-21",
@@ -4079,5 +4090,27 @@
 "link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129126323&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
 "fid": "",
 "wtype": "จ้างเหมาบริการ/เช่า"
+},
+{
+"pid": "69129470141",
+"title": "จ้างบำรุงรักษาและซ่อมแซมเครื่องจักรกล จำนวน ๒ เครื่อง โดยวิธีเฉพาะเจาะจง",
+"posted": "2026-12-24",
+"method": "เฉพาะเจาะจง",
+"winner": "เอ็มแอนด์เจแมชชีนเนอรี่",
+"price": 271780.0,
+"link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129470141&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
+"fid": "",
+"wtype": "ซ่อม/บำรุงรักษายานพาหนะเครื่องจักร"
+},
+{
+"pid": "69129477636",
+"title": "จ้างบำรุงรักษาและซ่อมแซมเครื่องผสมยางแอสฟัลท์ ยี่ห้อ POWER PLUS รุ่น PAP๑๒๐๐S รหัส ๐๖๒-๖๐-๐๐๐๑ โดยวิธีเฉพาะเจาะจง",
+"posted": "2026-12-24",
+"method": "เฉพาะเจาะจง",
+"winner": "เอ็มแอนด์เจแมชชีนเนอรี่",
+"price": 352720.15,
+"link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129477636&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
+"fid": "",
+"wtype": "ซ่อม/บำรุงรักษายานพาหนะเครื่องจักร"
 }
 ]
