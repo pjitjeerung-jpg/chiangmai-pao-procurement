@@ -4123,5 +4123,16 @@
 "link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129477636&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
 "fid": "",
 "wtype": "ซ่อม/บำรุงรักษายานพาหนะเครื่องจักร"
+},
+{
+"pid": "69129404332",
+"title": "เช่าใช้บริการระบบ Cloud Server งานระบบสารสนเทศ กองการเจ้าหน้าที่ องค์การบริหารส่วนจังหวัดเชียงใหม่ ประจำปีงบประมาณ พ.ศ.2570 โดยวิธีเฉพาะเจาะจง",
+"posted": "2026-12-24",
+"method": "เฉพาะเจาะจง",
+"winner": "เคเอ็น ดาต้า ซิสเต็มส์",
+"price": 160500.0,
+"link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129404332&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
+"fid": "",
+"wtype": "จ้างเหมาบริการ/เช่า"
 }
 ]
