@@ -3993,6 +3993,17 @@
 "wtype": "ซ่อม/บำรุงรักษายานพาหนะเครื่องจักร"
 },
 {
+"pid": "69129454941",
+"title": "จ้างเหมาปรับปรุงห้องคลังยา ห้องแพทย์ตรวจและห้องสังเกตอาการ จำนวน ๑ งาน โดยวิธีเฉพาะเจาะจง",
+"posted": "2026-12-21",
+"method": "เฉพาะเจาะจง",
+"winner": "นายอดิเรก ชัยกาวิล",
+"price": 90000.0,
+"link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129454941&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
+"fid": "",
+"wtype": "อาคาร/ไฟฟ้า/ก่อสร้างอื่น"
+},
+{
 "pid": "69129401696",
 "title": "ซื้อจัดซื้อเวชภัณฑ์ยา 6 รายการ โดยวิธีเฉพาะเจาะจง",
 "posted": "2026-12-22",
@@ -4134,5 +4145,27 @@
 "link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129404332&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
 "fid": "",
 "wtype": "จ้างเหมาบริการ/เช่า"
+},
+{
+"pid": "69129516304",
+"title": "ซื้อการจัดซื้อวัสดุเชื้อเพลิงและหล่อลื่นของฝ่ายเครื่องจักรกล ส่วนพัฒนาโครงสร้างพื้นฐาน สำนักช่าง เพื่อใช้ในการสนับสนุนเครื่องจักรกลฯ ภายในพื้นที่จังหวัดเชียงใหม่ ประจำปีงบประมาณ พ.ศ. 2570 ครั้งที่ 23 โดยวิธีเฉพาะเจาะจง",
+"posted": "2026-12-28",
+"method": "เฉพาะเจาะจง",
+"winner": "นอร์ธเทิร์น เชียงใหม่ออยล์",
+"price": 472680.0,
+"link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129516304&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
+"fid": "S02 M02",
+"wtype": "น้ำมันเชื้อเพลิง"
+},
+{
+"pid": "69129499641",
+"title": "จ้างเหมาบริการถ่ายเอกสาร ประจำเดือน มกราคม ๒๕๗๐ โดยวิธีเฉพาะเจาะจง",
+"posted": "2026-12-28",
+"method": "เฉพาะเจาะจง",
+"winner": "ดับเบิ้ลเอ หน้า ป.พัน ๗",
+"price": 50000.0,
+"link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129499641&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
+"fid": "",
+"wtype": "ครุภัณฑ์/วัสดุสำนักงาน/ยานพาหนะ"
 }
 ]
