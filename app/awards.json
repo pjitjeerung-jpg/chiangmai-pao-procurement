@@ -4167,5 +4167,16 @@
 "link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129499641&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
 "fid": "",
 "wtype": "ครุภัณฑ์/วัสดุสำนักงาน/ยานพาหนะ"
+},
+{
+"pid": "69129519434",
+"title": "ซื้อจัดซื้อน้ำมันเชื้อเพลิงและหล่อลื่นสำหรับออกปฏิบัติงานตามโครงการของฝ่ายช่างสุขาภิบาล สำนักช่าง ในพื้นที่จังหวัดเชียงใหม่ ครั้งที่ 6 โดยวิธีเฉพาะเจาะจง",
+"posted": "2026-12-28",
+"method": "เฉพาะเจาะจง",
+"winner": "นอร์ธเทิร์น เชียงใหม่ออยล์",
+"price": 481720.0,
+"link": "https://process.gprocurement.go.th/egp2procmainWeb/jsp/procsearch.sch?servlet=gojsp&proc_id=ShowHTMLFile&processFlows=Procure&projectId=69129519434&templateType=W2&temp_Announ=A&temp_itemNo=0&seqNo=1",
+"fid": "S03 M02",
+"wtype": "น้ำมันเชื้อเพลิง"
 }
 ]
